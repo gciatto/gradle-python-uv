@@ -1,3 +1,21 @@
+## [1.0.6](https://github.com/gciatto/gradle-python-uv/compare/1.0.5...1.0.6) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.classgraph:classgraph to v5.0.3 ([#52](https://github.com/gciatto/gradle-python-uv/issues/52)) ([ef8b7c8](https://github.com/gciatto/gradle-python-uv/commit/ef8b7c86e611252b728474f6441d7cc096af15f5))
+* **deps:** update dependency uv to v0.13.10 ([#51](https://github.com/gciatto/gradle-python-uv/issues/51)) ([31302b4](https://github.com/gciatto/gradle-python-uv/commit/31302b4bb204e1b6d4c459a22e431e9aa9b1546a))
+* **deps:** update dependency uv to v0.13.12 ([#53](https://github.com/gciatto/gradle-python-uv/issues/53)) ([6e5641e](https://github.com/gciatto/gradle-python-uv/commit/6e5641e1bca55f6b9cd5fc2f78ad4280b5971bb3))
+* **deps:** update node.js to 26.14 ([#56](https://github.com/gciatto/gradle-python-uv/issues/56)) ([db4d6ea](https://github.com/gciatto/gradle-python-uv/commit/db4d6ea90c5d5d9dbf547ecc0c50412974b6334c))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#60](https://github.com/gciatto/gradle-python-uv/issues/60)) ([5f68cec](https://github.com/gciatto/gradle-python-uv/commit/5f68cec97cd295555f3f9cd8312d8282e1ba2f86))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#57](https://github.com/gciatto/gradle-python-uv/issues/57)) ([b32c3b6](https://github.com/gciatto/gradle-python-uv/commit/b32c3b66de880bc5065a11d636ca1d9bbd2eef0e))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#54](https://github.com/gciatto/gradle-python-uv/issues/54)) ([7ef9348](https://github.com/gciatto/gradle-python-uv/commit/7ef93481241aa8c8da433ff633be424ec652fd1b))
+
 ## [1.0.5](https://github.com/gciatto/gradle-python-uv/compare/1.0.4...1.0.5) (2026-11-28)
 
 ### Dependency updates
