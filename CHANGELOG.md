@@ -1,3 +1,12 @@
+## [1.0.7](https://github.com/gciatto/gradle-python-uv/compare/1.0.6...1.0.7) (2026-12-11)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#63](https://github.com/gciatto/gradle-python-uv/issues/63)) ([fa1f31d](https://github.com/gciatto/gradle-python-uv/commit/fa1f31d9314fe4fb805c323c42ecdad8bf6bea2b))
+* **deps:** update dependency uv to v0.13.13 ([#58](https://github.com/gciatto/gradle-python-uv/issues/58)) ([48990f4](https://github.com/gciatto/gradle-python-uv/commit/48990f48b205a7ebb13e974fd0f19c4009632ec6))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#59](https://github.com/gciatto/gradle-python-uv/issues/59)) ([eb03993](https://github.com/gciatto/gradle-python-uv/commit/eb03993040cc34689ce78f55343f5210669c3cfa))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#61](https://github.com/gciatto/gradle-python-uv/issues/61)) ([274b28b](https://github.com/gciatto/gradle-python-uv/commit/274b28b3a77343df0ec162a8daf1c8e6da73a420))
+
 ## [1.0.6](https://github.com/gciatto/gradle-python-uv/compare/1.0.5...1.0.6) (2026-12-09)
 
 ### Dependency updates
